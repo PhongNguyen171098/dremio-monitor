@@ -1,0 +1,39 @@
+# ============================================================
+# .gitignore — Dremio Monitor
+# ============================================================
+
+# === SECRETS (NEVER commit these) ===
+.env
+*.env
+.env.local
+.env.production
+
+# === Python ===
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# === Logs & Output ===
+*.log
+logs/
+dq_audit_log.csv
+bank_marketing_clean.csv
+
+# === OS ===
+.DS_Store
+Thumbs.db
+
+# === IDE ===
+.vscode/
+.idea/
+*.swp
+
+# === Docker ===
+*.env.docker
