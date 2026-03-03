@@ -1,0 +1,9 @@
+shop_code,shop_id,shop_name,last_update_order
+SHOP_US_001,shop_1001,TechGadgets Store,2025-02-26 18:30:00
+SHOP_US_002,shop_1002,HomeDecor Haven,2025-02-26 12:00:00
+SHOP_EU_003,shop_1003,Fashion Forward EU,2025-01-15 09:00:00
+SHOP_EU_004,shop_1004,Sports & Outdoors Berlin,2025-01-20 14:00:00
+SHOP_AS_005,shop_1005,Electronics Hub SG,2025-02-25 20:00:00
+SHOP_AS_006,shop_1006,Beauty & Wellness TH,,
+SHOP_US_007,shop_1007,Pet Supplies Corner,2025-02-10 08:00:00
+SHOP_EU_008,shop_1008,Organic Foods Market,2025-02-26 16:45:00

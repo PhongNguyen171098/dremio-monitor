@@ -1,0 +1,9 @@
+table_name,last_updated,type,owner,description
+sales.fact_orders_daily,2025-02-26 23:59:00,P0,data-platform-team,Daily order aggregation — must update before midnight
+finance.fact_revenue_region,2025-02-26 06:00:00,P0,finance-team,Regional revenue rollup for CFO dashboard
+catalog.dim_products,2025-02-25 18:00:00,P1,catalog-team,Product master data — synced from ERP daily
+marketing.customer_rfm,2025-02-25 10:00:00,P1,marketing-team,RFM segmentation — refreshed every 24h
+ops.inventory_daily,2025-02-24 08:00:00,P2,ops-team,Inventory snapshot — updated every 48h
+logistics.shipment_tracking,2025-02-23 14:00:00,P2,logistics-team,Shipment status — updated every 48h
+hr.headcount_monthly,,P3,hr-team,Monthly headcount — NULL means never loaded
+analytics.ab_test_results,2025-02-20 09:00:00,P3,analytics-team,A/B test results — updated weekly

@@ -1,0 +1,6 @@
+reflection_id,reflection_name,status,dataset_name,last_refreshed_at,error_message
+refl_001a2b3c,orders_daily_agg,FAILED,sales.fact_orders_daily,2025-02-20 08:00:00,Arrow Flight timeout after 30s
+refl_002d4e5f,product_catalog_raw,EXPIRED,catalog.dim_products,2025-02-19 14:30:00,Refresh exceeded max duration
+refl_003g6h7i,customer_segments,FAILED,marketing.customer_rfm,2025-02-25 00:00:00,Source dataset schema changed
+refl_004j8k9l,revenue_by_region,REFRESH_SUBMITTED,finance.fact_revenue_region,2025-02-26 22:00:00,Stuck in REFRESH_SUBMITTED for >2h
+refl_005m0n1o,inventory_snapshot,FAILED,ops.inventory_daily,,No source data available
