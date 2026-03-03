@@ -1,0 +1,33 @@
+# Secrets — NEVER include in Docker image
+.env
+*.env
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+
+# Tests & dev tools
+tests/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Docs & sample data (not needed in container)
+docs/
+sample_data/
+*.md
+
+# Git
+.git/
+.gitignore
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
